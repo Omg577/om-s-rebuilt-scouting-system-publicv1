@@ -1,0 +1,89 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.nox/
+.tox/
+
+# Type check / linters
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# ===== Project-specific: outputs / large media =====
+# Raw match videos + extracted frames are huge
+data/**/*.mp4
+data/**/*.mov
+data/**/*.mkv
+data/**/*.avi
+
+# If you also store raw downloads or clips
+data/**/raw/
+data/**/clips/
+data/**/downloads/
+
+# Extracted frames
+data/**/frames/
+data/**/frames_*/
+data/**/images/
+data/**/imgs/
+
+# Pipeline outputs (JSON + debug renders) — keep if you want reproducibility
+data/outputs/
+data/**/outputs/
+*.mp4
+*.avi
+
+# Model weights / training artifacts
+runs/
+wandb/
+mlruns/
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# Dataset caches
+datasets/
+data/**/datasets/
+cache/
+**/.cache/
+
+# ===== Windows quirks =====
+# PowerShell history / local config
+*.lnk
+/om's rebuilt scouting solution
